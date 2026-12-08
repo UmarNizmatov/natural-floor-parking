@@ -1,0 +1,11 @@
+{
+  "name": "natural-floor-parking",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=esm --minify --outfile=public/app.js",
+    "dev": "esbuild src/main.js --bundle --format=esm --outfile=public/app.js --servedir=public --serve=8123"
+  },
+  "dependencies": { "three": "0.186.0" },
+  "devDependencies": { "esbuild": "0.25.0" }
+}
