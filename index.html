@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#121417">
+<title>Natural Floor · подземная стоянка в 3D</title>
+<meta name="description" content="Пройдитесь по подземной стоянке и примерьте эпоксидный пол Natural Floor.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%233a3e43'/%3E%3Cpath d='M6 24 16 6h4L10 24z' fill='%23c9ccd0'/%3E%3Cpath d='M13 24 23 6h3L16 24z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+<main id="scene" aria-label="3D-прогулка по подземной стоянке"></main>
+
+<header class="top">
+  <div class="brand"><strong>Natural Floor</strong><span id="brand-sub">Подземная стоянка</span></div>
+  <div class="top-actions">
+    <div class="menu" id="places-wrap">
+      <button id="places-btn" class="pill drop" aria-haspopup="true" aria-expanded="false">Точки</button>
+      <div id="places" class="menu-list" role="menu" hidden></div>
+    </div>
+  </div>
+</header>
+
+<section class="panel" aria-label="Дизайн пола">
+  <button id="toggle-panel" class="handle" aria-label="Свернуть или развернуть панель"><span></span></button>
+  <div class="row head">
+    <button id="prev" class="arrow" aria-label="Предыдущий дизайн">‹</button>
+    <div class="title"><p>Эпоксидный пол Natural Floor</p><h1 id="design-title">…</h1></div>
+    <span id="count" class="count"></span>
+    <button id="next" class="arrow" aria-label="Следующий дизайн">›</button>
+  </div>
+  <div id="chips" class="chips" role="group" aria-label="Варианты пола"></div>
+  <div id="emblems" class="emblems" hidden><div class="list"></div></div>
+</section>
+
+<div id="hint" hidden>
+  <b>Как смотреть</b>
+  <span class="desk">Тяните мышью, чтобы осмотреться. Нажмите на пол, чтобы перейти туда. Клавиши W A S D, колесо двигает вперёд. Q и E листают дизайны.</span>
+  <span class="touch">Ведите пальцем, чтобы осмотреться. Нажмите на пол, чтобы перейти туда. Два пальца приближают.</span>
+</div>
+
+<div id="loading" role="status">
+  <div class="load-box"><strong>Natural Floor</strong><span id="load-text">Загружаем…</span><progress id="load-progress" max="100" value="20"></progress></div>
+</div>
+<script type="module" src="app.js?v=3"></script>
+</body>
+</html>
